@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Carrito Simple</title>
+</head>
+<body>
+    <h1>CARRITO</h1>
+
+    <form action="/agregar" method="post">
+        <input type="text" name="producto" placeholder="Producto" required>
+        <button type="submit">Agregar</button>
+    </form>
+
+    <ul>
+        {% for p in carrito %}
+            <li>{{ p }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
